@@ -24249,10 +24249,10 @@
 		{
 			"id": "mLaIXqegPydSI_3uQLYt6",
 			"type": "arrow",
-			"x": 5216.824537938954,
-			"y": 4996.392855939772,
+			"x": 5216.824537938953,
+			"y": 4996.392855939774,
 			"width": 61.95701504990848,
-			"height": 124.869685151667,
+			"height": 124.86968515166882,
 			"angle": 2.935801549336327,
 			"strokeColor": "#1971c2",
 			"backgroundColor": "#ffec99",
@@ -24268,11 +24268,11 @@
 				"type": 2
 			},
 			"seed": 1570888986,
-			"version": 281,
-			"versionNonce": 615583109,
+			"version": 282,
+			"versionNonce": 849472132,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1796136968071,
+			"updated": 1796212574819,
 			"link": null,
 			"locked": false,
 			"points": [
@@ -24285,8 +24285,8 @@
 					-63.95928978276879
 				],
 				[
-					2.5038482116679006,
-					-124.869685151667
+					2.503848211666991,
+					-124.86968515166882
 				]
 			],
 			"lastCommittedPoint": null,
@@ -24315,9 +24315,9 @@
 		{
 			"id": "S1p_uGH4lYXems_qBYp3S",
 			"type": "arrow",
-			"x": 5287.507149139181,
-			"y": 4957.996840618622,
-			"width": 132.36024394989636,
+			"x": 5287.507149139182,
+			"y": 4957.9968406186235,
+			"width": 132.36024394989545,
 			"height": 184.00076050085408,
 			"angle": 2.935801549336327,
 			"strokeColor": "#1971c2",
@@ -24334,11 +24334,11 @@
 				"type": 2
 			},
 			"seed": 105040838,
-			"version": 352,
-			"versionNonce": 211752165,
+			"version": 353,
+			"versionNonce": 931789316,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1796136968072,
+			"updated": 1796212574819,
 			"link": null,
 			"locked": false,
 			"points": [
@@ -24351,7 +24351,7 @@
 					-40.60681892678895
 				],
 				[
-					-70.35471518298618,
+					-70.35471518298527,
 					-184.00076050085408
 				]
 			],
@@ -40967,7 +40967,7 @@
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": -4781.136260897914,
+		"scrollX": -7883.636260897914,
 		"scrollY": 289.41774274235286,
 		"zoom": {
 			"value": 0.1
@@ -41012,6 +41012,7 @@
 		"inputDevice": "auto",
 		"showHints": true
 	},
+	"prevTextMode": "parsed",
 	"files": {
 		"dcf8ed3fefc9e4df26dd85968b7826a77835908f": {
 			"mimeType": "image/png",
